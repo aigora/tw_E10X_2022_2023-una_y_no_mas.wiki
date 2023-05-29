@@ -114,3 +114,23 @@ Esta opcion te lleva a la funcion que te hace la media de esa energia
 
 Si eliges la opcion "c" te enseña la energía que más gasta
 
+![33](https://github.com/aigora/tw_E10X_2022_2023-una_y_no_mas/assets/61228392/f05f36f2-ffa6-4102-a631-67568a36783a)
+
+Te lleva a esta función.
+
+![34](https://github.com/aigora/tw_E10X_2022_2023-una_y_no_mas/assets/61228392/8f26dc3d-7a85-451b-a3fb-f980d3fc5473)
+
+![35](https://github.com/aigora/tw_E10X_2022_2023-una_y_no_mas/assets/61228392/0362017b-a161-41ee-8813-c889b89b07c4)
+
+Todas estas opciones al final te vuelven a llevar al menu principal gracias al return menu(nombre);.
+
+Por ultimo nos queda explicar si pulsas 2 en el menu primcipal te mostraran los usuarios anteriores y si pulsas tres te mostrara los ultimos datos buscados.
+
+![36](https://github.com/aigora/tw_E10X_2022_2023-una_y_no_mas/assets/61228392/5fb2f55a-196c-44e2-8f65-e75182f028e2)
+
+![37](https://github.com/aigora/tw_E10X_2022_2023-una_y_no_mas/assets/61228392/018f3046-a2d7-4eb6-8bae-e379e1188746)
+
+
+
+
+
