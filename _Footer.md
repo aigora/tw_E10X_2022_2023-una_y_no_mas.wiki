@@ -126,7 +126,8 @@ Todas estas opciones al final te vuelven a llevar al menu principal gracias al r
 
 Por ultimo nos queda explicar si pulsas 2 en el menu primcipal te mostraran los usuarios anteriores y si pulsas tres te mostrara los ultimos datos buscados.
 
-![36](https://github.com/aigora/tw_E10X_2022_2023-una_y_no_mas/assets/61228392/5fb2f55a-196c-44e2-8f65-e75182f028e2)
+![38](https://github.com/aigora/tw_E10X_2022_2023-una_y_no_mas/assets/61228392/ece80cdc-1c8d-4f6e-beed-cce4d7eaa448)
+
 
 ![37](https://github.com/aigora/tw_E10X_2022_2023-una_y_no_mas/assets/61228392/018f3046-a2d7-4eb6-8bae-e379e1188746)
 
