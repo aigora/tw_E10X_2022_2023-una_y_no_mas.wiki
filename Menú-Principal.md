@@ -9,4 +9,5 @@ Si pulsa la tecla cero<0>, se acaba el programa y esperamos que vuelva pronto pa
 ![Captura de pantalla (104)](https://github.com/aigora/tw_E10X_2022_2023-una_y_no_mas/assets/80490459/99e937dc-b506-4f78-b2bb-4cbca3d4a57c)
 
 Si pulsa la tecla uno<1>, te aparecerá otro menú. Para continuar el programa tendrás que introducir una de las tres opciones <a-c> (Si introduces otra letra que no sea <a-c> empezara un bucle que continuara hasta que no introduzcas uno de esos valores).
-En este caso tambien podrás escribir la letras en mayúsculas <A-C>.
+En este caso tambien podrás escribir la letras en mayúsculas <A-C>. Si pulsas la tecla c) sales al menú primero.
+
